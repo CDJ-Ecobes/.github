@@ -37,16 +37,6 @@ Ici, vous trouverez les différents projets qui font partie de cette organisatio
 
 ---
 
-<h2 align="center">Les dépôts de test</h2>
-
-<p align="center"><em>Ces dépôts servent aux essais et à l'apprentissage de l'équipe de développement.</em></p>
-
-<a href="https://github.com/CDJ-Ecobes/R360_environnement_test"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/carte-environnement-test.png"><source media="(prefers-color-scheme: light)" srcset="assets/carte-environnement-test-claire.png"><img alt="R360_environnement_test — Dépôt d'apprentissage GitHub" src="assets/carte-environnement-test.png"></picture></a>
-
-<a href="https://github.com/CDJ-Ecobes/TEST-ECOBES-DEV"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/carte-test-ecobes-dev.png"><source media="(prefers-color-scheme: light)" srcset="assets/carte-test-ecobes-dev-claire.png"><img alt="TEST-ECOBES-DEV — Bac à sable de tests de scripts" src="assets/carte-test-ecobes-dev.png"></picture></a>
-
----
-
 <h2 align="center">Vous débutez sur GitHub ?</h2>
 
 Des guides pas à pas ont été préparés pour vous : commencez par la page
